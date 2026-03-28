@@ -1,0 +1,127 @@
+قائمة البيانات الكاملة والحقول في Firebase (Firestore) بناءً على الصور المعتمدة:
+
+=========================================
+1. المجموعة الرئيسية (Collection): drivers
+=========================================
+اسم المستند (Document ID): [UID الخاص بالسائق]
+
+الحقول (Fields):
+-----------------
+- activeVehicleType (Map):
+    * base_price (Number)
+    * name (String)
+
+- carPlate (String)
+
+- carPlateDetails (Map):
+    * arabic (String)
+    * english (String)
+    * numbers (String)
+
+- completedOrdersCount (Number)
+
+- contactNumber (String)
+
+- createdAt (Timestamp)
+
+- driverId (String)
+
+- fcmToken (String)
+
+- fullName (String)
+
+- hasCompletedFirstOrder (Boolean)
+
+- idNumber (String)
+
+- images (Map): يحتوي على روابط الصور العشر (profile, id_card, license, registration, insurance, car_front, car_back, car_right, car_left, plate)
+
+- isApproved (Boolean)
+
+- isOnline (Boolean)
+
+- language (String)
+
+- lastLocationUpdate (Timestamp)
+
+- lastStatusUpdate (Timestamp)
+
+- lastWalletUpdate (Timestamp)
+
+- lat (Number)
+
+- lng (Number)
+
+- missedOrdersCount (Number)
+
+- nationality (String)
+
+- phoneNumber (String)
+
+- rating (Number)
+
+- ratingsCount (Number)
+
+- referralCode (String)
+
+- updatedAt (Timestamp)
+
+- vehicleType (Map):
+    * base_price (Number)
+    * icon (String)
+    * name (String)
+
+- walletBalance (Number)
+
+- whatsappNumber (String)
+
+- referredBy (String or null)
+
+- rejectionCount (Number)
+
+- selectedCategories (Array): قائمة بأنواع المركبات المتاحة للسائق.
+
+- serviceScope (String): "internal" أو "both".
+
+- tier (Map):
+    * bonus (Number)
+    * color (String)
+    * name (String)
+
+- totalEarnings (Number)
+
+=========================================
+2. المجموعات الفرعية (Sub-collections)
+=========================================
+
+أ- المجموعة: Wallet_states (تم التحديث بناءً على صورة الحقول الداخلية)
+-------------------------
+- amount (Number)
+- balance_after (Number)
+- method (String)
+- orderId (String)
+- timestamp (Timestamp)
+- title (String)
+- type (String)
+
+ب- المجموعة: wallet_transactions
+-------------------------------
+- amount (Number)
+- commissionAmount (Number)
+- commissionRate (Number)
+- type (String)
+- title (String)
+- orderId (String)
+- description (String)
+- status (String)
+- timestamp (Timestamp)
+
+ج- المجموعة: ratings
+-------------------
+- apprating (Number)
+- rating (Number)
+- traits (Array)
+- userName (String)
+- createdAt (Timestamp)
+- orderId (String)
+- feedback (String)

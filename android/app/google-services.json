@@ -1,0 +1,68 @@
+{
+  "project_info": {
+    "project_number": "861488184577",
+    "project_id": "naqlenet",
+    "storage_bucket": "naqlenet.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861488184577:android:2883129d035ada52de2f00",
+        "android_client_info": {
+          "package_name": "net.naqle.driver"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861488184577-pb7cui01prn515cs1976te9f023v0qpj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEjES4xdCg3gHKbPcs1l8r1CZ8yS1J3Z0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861488184577-pb7cui01prn515cs1976te9f023v0qpj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:861488184577:android:59d0b18e9d70ceb9de2f00",
+        "android_client_info": {
+          "package_name": "net.naqle.flutter"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "861488184577-pb7cui01prn515cs1976te9f023v0qpj.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEjES4xdCg3gHKbPcs1l8r1CZ8yS1J3Z0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "861488184577-pb7cui01prn515cs1976te9f023v0qpj.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

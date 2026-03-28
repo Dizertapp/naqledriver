@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <attr name="otp_box_background" format="reference|color" />
+    <attr name="otp_box_background_active" format="reference|color" />
+    <attr name="otp_box_background_success" format="reference|color" />
+    <attr name="otp_box_background_error" format="reference|color" />
+    <attr name="otp_text_size" format="dimension" />
+    <attr name="width" format="dimension" />
+    <attr name="length" format="integer" />
+
+    <attr name="buttonTheme" format="enum">
+        <enum name="dark" value="0" />
+        <enum name="light" value="1" />
+    </attr>
+
+    <!-- Navigation attributes if missing -->
+    <attr name="navGraph" format="reference" />
+    <attr name="defaultNavHost" format="boolean" />
+
+    <!-- Progress bar attributes -->
+    <attr name="cpb_round_border" format="boolean" />
+</resources>
